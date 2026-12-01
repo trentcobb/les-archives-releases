@@ -6,6 +6,21 @@
         <description>Sparkle update feed for les Archives</description>
         <language>en</language>
         <item>
+            <title>les Archives 1.2.6</title>
+            <pubDate>Tue, 01 Dec 2026 09:16:00 -0500</pubDate>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[
+                <p>Video comes to les Archives — add clips to carousels, stories and reels, edit them like photos, and publish from the app. Plus editor and sync polish.</p>
+            ]]></description>
+            <enclosure
+                url="https://github.com/trentcobb/les-archives-releases/releases/download/v1.2.6/les_Archives_1.2.6.zip"
+                sparkle:version="26"
+                sparkle:shortVersionString="1.2.6"
+                sparkle:edSignature="3Pf/mArnmp6RWN6S0RGBnNZLz3htMX+XvXkVPps3oXGtufkOlHsBayCzkJhwGE5jR7pW0cQsHad7/RfVPHOSDw=="
+                length="59616266"
+                type="application/octet-stream"/>
+        </item>
+        <item>
             <title>les Archives 1.2.5</title>
             <pubDate>Fri, 20 Nov 2026 21:15:35 -0500</pubDate>
             <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
