@@ -6,6 +6,21 @@
         <description>Sparkle update feed for les Archives</description>
         <language>en</language>
         <item>
+            <title>les Archives 1.2.8.2</title>
+            <pubDate>Sun, 06 Dec 2026 16:59:05 -0500</pubDate>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[
+                <p>Approvals, redrawn. See each post exactly as it will look on Instagram, fix a caption or the time yourself, then approve. Posts sent back for changes now land with whoever made them, under Back to you.</p>
+            ]]></description>
+            <enclosure
+                url="https://github.com/trentcobb/les-archives-releases/releases/download/v1.2.8.2/les_Archives_1.2.8.2.zip"
+                sparkle:version="29"
+                sparkle:shortVersionString="1.2.8.2"
+                sparkle:edSignature="+3fRb/vuQxdCHwXY1kVp6IqkB1nnm2/cm3LTZ5cXS3LFT4knKmJmAr+Lw6q5NgXlF/BkVv0zRgqfSL4d+dkTCg=="
+                length="61214745"
+                type="application/octet-stream"/>
+        </item>
+        <item>
             <title>les Archives 1.2.8</title>
             <pubDate>Sun, 06 Dec 2026 15:19:03 -0500</pubDate>
             <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
