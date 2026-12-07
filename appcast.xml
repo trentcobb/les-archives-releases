@@ -6,6 +6,21 @@
         <description>Sparkle update feed for les Archives</description>
         <language>en</language>
         <item>
+            <title>les Archives 1.2.8.3</title>
+            <pubDate>Sun, 06 Dec 2026 23:44:40 -0500</pubDate>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[
+                <p>A new dashboard: The Edition. Your day as a front page, with what needs you leading, photos that turn to color on hover, and a fresh newsprint sheet each edition. Recent activity is gone.</p>
+            ]]></description>
+            <enclosure
+                url="https://github.com/trentcobb/les-archives-releases/releases/download/v1.2.8.3/les_Archives_1.2.8.3.zip"
+                sparkle:version="30"
+                sparkle:shortVersionString="1.2.8.3"
+                sparkle:edSignature="b6wEtoSdJTGYFnTJBcGzoiwt/gPKJju+JSgrR9KCtk7X5dFb9rAsiqQkMTBO/qaYvGZDizvG5a9apBBMWw2DAQ=="
+                length="65659289"
+                type="application/octet-stream"/>
+        </item>
+        <item>
             <title>les Archives 1.2.8.2</title>
             <pubDate>Sun, 06 Dec 2026 16:59:05 -0500</pubDate>
             <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
