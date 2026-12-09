@@ -6,6 +6,21 @@
         <description>Sparkle update feed for les Archives</description>
         <language>en</language>
         <item>
+            <title>les Archives 1.2.9</title>
+            <pubDate>Wed, 09 Dec 2026 15:37:40 -0500</pubDate>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[
+                <p>Editor requests now read like a front page, on the Mac dashboard and in the iPhone Inbox, and a request from a pre-cleared publication no longer slips past unseen. Hover a slide with a clip to play it, in the builders and right in the calendar. Sharper photos from Dropbox, a lighter backup check, and jobs stay in the studio they belong to.</p>
+            ]]></description>
+            <enclosure
+                url="https://github.com/trentcobb/les-archives-releases/releases/download/v1.2.9/les_Archives_1.2.9.zip"
+                sparkle:version="2"
+                sparkle:shortVersionString="1.2.9"
+                sparkle:edSignature="1BWJsoFNvKf9R+WKNGDMEyw8KSClLkGn8LLvgv8BAal66jRNTKNT3dunj1lGYmsUZYKzzjlVojws+eqHYLKBAQ=="
+                length="66200889"
+                type="application/octet-stream"/>
+        </item>
+        <item>
             <title>les Archives 1.2.8.3</title>
             <pubDate>Sun, 06 Dec 2026 23:44:40 -0500</pubDate>
             <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
