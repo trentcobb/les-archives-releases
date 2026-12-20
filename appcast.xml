@@ -6,6 +6,21 @@
         <description>Sparkle update feed for les Archives</description>
         <language>en</language>
         <item>
+            <title>les Archives 1.3.0</title>
+            <pubDate>Sun, 20 Dec 2026 13:23:24 -0500</pubDate>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[
+                <p>Studio templates: film borders, contact sheets, two-slide spreads, and edge-to-edge stacks, with fill-and-reframe inside a box and videos in layouts. Copy and paste a style between slides, keyboard shortcuts, undo for inspector edits, filmstrip reorder, and favorites. Cataloging now skips photos already in the cloud, so you never pay to tag the same image twice. Search finds words in a photo's alt text or caption, singular or plural, and by color, style, formality, or venue. Seat limits per plan, and bring your own Anthropic key by invitation. On iPhone: smoother dragging, press-and-hold and swipe, and video posts to Instagram.</p>
+            ]]></description>
+            <enclosure
+                url="https://github.com/trentcobb/les-archives-releases/releases/download/v1.3.0/les_Archives_1.3.0.zip"
+                sparkle:version="33"
+                sparkle:shortVersionString="1.3.0"
+                sparkle:edSignature="voq8eVJuZB5nRlWp1kXZu8mJVIjyyqY8+vHVbXUUi86Gs0hLG52hPFxI1EuMyZobOD7WbAVqERXXhYL+KBCUCw=="
+                length="69778542"
+                type="application/octet-stream"/>
+        </item>
+        <item>
             <title>les Archives 1.2.9.1</title>
             <pubDate>Wed, 09 Dec 2026 16:06:22 -0500</pubDate>
             <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
