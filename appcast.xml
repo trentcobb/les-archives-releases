@@ -6,6 +6,21 @@
         <description>Sparkle update feed for les Archives</description>
         <language>en</language>
         <item>
+            <title>les Archives 1.3.3</title>
+            <pubDate>Wed, 30 Dec 2026 12:32:05 -0500</pubDate>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[
+                <p>Fixes the Dropbox Connect button.</p>
+            ]]></description>
+            <enclosure
+                url="https://github.com/trentcobb/les-archives-releases/releases/download/v1.3.3/les_Archives_1.3.3.zip"
+                sparkle:version="36"
+                sparkle:shortVersionString="1.3.3"
+                sparkle:edSignature="8sKvIkkWnuPCJ1ysBGhP5wcOJ/pZY40X0vk8QDVJOv9lUXMvd0dWrXm1zqdf5I+pAYdz23M274v/3hyKT9UiDQ=="
+                length="69320247"
+                type="application/octet-stream"/>
+        </item>
+        <item>
             <title>les Archives 1.3.2</title>
             <pubDate>Tue, 29 Dec 2026 23:24:21 -0500</pubDate>
             <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
