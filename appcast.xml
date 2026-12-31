@@ -6,6 +6,21 @@
         <description>Sparkle update feed for les Archives</description>
         <language>en</language>
         <item>
+            <title>les Archives 1.3.4</title>
+            <pubDate>Thu, 31 Dec 2026 00:21:59 -0500</pubDate>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[
+                <p>One box for your Anthropic key. Save it once and it works on your Mac, on your iPhone and for your team. Signing out now clears everything from that account. Instagram autoposting is marked coming soon.</p>
+            ]]></description>
+            <enclosure
+                url="https://github.com/trentcobb/les-archives-releases/releases/download/v1.3.4/les_Archives_1.3.4.zip"
+                sparkle:version="38"
+                sparkle:shortVersionString="1.3.4"
+                sparkle:edSignature="JvZGHK5yS0LM749iIVT6WVBwxlXLQoPhXC8ZlT4I8vSR5QOclulMeK/FGD0q9EJc53B7v8wMRBjeF25ErpklAw=="
+                length="69487890"
+                type="application/octet-stream"/>
+        </item>
+        <item>
             <title>les Archives 1.3.3</title>
             <pubDate>Wed, 30 Dec 2026 12:32:05 -0500</pubDate>
             <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
